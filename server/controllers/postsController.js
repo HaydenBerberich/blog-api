@@ -87,6 +87,13 @@ export async function editPost(req, res) {
       ...(title !== undefined && { title }),
       ...(text !== undefined && { text }),
     },
+    include: {
+      user: {
+        select: {
+          username: true,
+        },
+      },
+    },
   });
 
   res.status(200).json(post);

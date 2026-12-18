@@ -8,7 +8,9 @@ export default function Home() {
 
   useEffect(() => {
     async function getPosts() {
-      const response = await fetch(`${import.meta.env.VITE_API_URL}/posts`);
+      const response = await fetch(
+        `${import.meta.env.VITE_API_URL}/posts/published`,
+      );
       const data = await response.json();
 
       if (!response.ok) {
