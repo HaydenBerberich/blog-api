@@ -64,6 +64,13 @@ export async function postPublish(req, res) {
     data: {
       published: !currPost.published,
     },
+    include: {
+      user: {
+        select: {
+          username: true,
+        },
+      },
+    },
   });
 
   res.status(200).json(post);
