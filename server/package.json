@@ -1,5 +1,8 @@
 {
   "type": "module",
+  "scripts": {
+    "start": "node app.js"
+  },
   "devDependencies": {
     "prisma": "^7.10.1"
   },
