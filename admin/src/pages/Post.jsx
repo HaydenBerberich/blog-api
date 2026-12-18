@@ -175,6 +175,7 @@ export default function Posts() {
   return (
     <>
       <h1>{post.title}</h1>
+      <h2>{post.user.username}</h2>
       <p>{post.text}</p>
       {user.id === post.userId && (
         <>

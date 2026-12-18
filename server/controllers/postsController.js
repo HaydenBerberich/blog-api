@@ -19,6 +19,13 @@ export async function getPost(req, res) {
     where: {
       id: Number(req.params.id),
     },
+    include: {
+      user: {
+        select: {
+          username: true,
+        },
+      },
+    },
   });
 
   res.status(200).json(post);
